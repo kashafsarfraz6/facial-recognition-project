@@ -1,0 +1,12 @@
+{
+    "model_name": "SiameseNetwork",
+    "image_size": 128,
+    "channels": 3,
+    "embedding_size": 128,
+    "normalization": "L2",
+    "margin": 0.2,
+    "distance_metric": "squared_euclidean",
+    "mining_strategy": "semi-hard",
+    "best_validation_auc": 0.8884413150613253,
+    "threshold": 1.1885113716125488
+}
