@@ -7,6 +7,10 @@
     "margin": 0.2,
     "distance_metric": "squared_euclidean",
     "mining_strategy": "semi-hard",
-    "best_validation_auc": 0.8884413150613253,
-    "threshold": 1.1885113716125488
+    "best_validation_auc": 0.915268,
+    "threshold": 1.3714438676834106,
+    "epochs_trained": 20,
+    "identification_method": "nearest",
+    "identification_threshold": 0.32,
+    "optimization_epochs_completed": 4
 }
